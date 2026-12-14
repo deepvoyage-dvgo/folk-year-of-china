@@ -1,0 +1,13 @@
+数据与文字许可 · Data and text licence
+
+本数据包 data/ 目录下的数据文件，以及其中 Terra Tempo 自有的说明文字，按知识共享署名 4.0 国际许可协议（CC BY 4.0）授权。
+完整法律文本见 licenses/cc-by-4.0-legalcode.txt，或 https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans
+
+署名方式：民俗节历 · 中国民俗节庆开放资料库，Terra Tempo，版本 2026.12，https://folk.beontempo.com/
+
+出处表（sources）中链接的网页及其内容属于各自的权利人，不在本许可范围内。
+scripts/ 目录下的校验脚本按 Apache License 2.0 授权，见 LICENSE。
+
+The data files in data/ and Terra Tempo's original text are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Attribution: Folk Year of China, Terra Tempo, version 2026.12, https://folk.beontempo.com/
+Web pages linked in the sources table belong to their respective owners and are not covered by this licence.

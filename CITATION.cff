@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "如使用本数据，请按以下信息引用，并链接 https://folk.beontempo.com/。If you use this dataset, please cite it as below."
+type: dataset
+title: "民俗节历 · 中国民俗节庆开放资料库 (Folk Year of China: An open dataset of Chinese folk festivals)"
+version: "2026.12"
+date-released: "{{RELEASE_DATE}}"
+authors:
+  - name: "Terra Tempo"
+url: "https://folk.beontempo.com/"
+repository-code: "{{REPO_URL}}"
+license: CC-BY-4.0
+keywords:
+  - Chinese folk festivals
+  - intangible cultural heritage
+  - lunar calendar
+  - open data

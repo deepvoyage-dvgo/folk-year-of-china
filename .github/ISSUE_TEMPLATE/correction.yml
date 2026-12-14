@@ -1,0 +1,41 @@
+name: 资料勘误 Correction
+description: 名称、地区、习俗说明或日期有误
+labels: [correction]
+body:
+  - type: input
+    id: festival
+    attributes:
+      label: 节庆名或 ID
+      description: 例如 洛阳牡丹文化节 或 henan-luoyang-mudan
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: 举办地区
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: 需要修改的内容
+      options: [名称, 地区, 说明文字, 举办规律, 日期, 出处链接, 其他]
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: 正确的事实是什么
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 公开出处链接
+      description: 主办方公告、政府网站、非遗名录或媒体报道。没有公开出处暂时无法收录。请只附链接，不要粘贴原文。
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 简短理由
