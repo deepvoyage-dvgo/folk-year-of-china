@@ -9,7 +9,7 @@ Local names, customs, timing rules and dated occurrences of festivals across Chi
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-2026.12-11A3AA.svg)](CHANGELOG.md)
-[![Festivals](https://img.shields.io/badge/festivals-2-orange.svg)](data/festivals.csv)
+[![Festivals](https://img.shields.io/badge/festivals-100-orange.svg)](data/festivals.csv)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-3776AB.svg)](scripts/validate_release.py)
 [![Validate data](https://github.com/deepvoyage-dvgo/folk-year-of-china/actions/workflows/validate-data.yml/badge.svg)](https://github.com/deepvoyage-dvgo/folk-year-of-china/actions/workflows/validate-data.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/deepvoyage-dvgo/folk-year-of-china?style=social)](https://github.com/deepvoyage-dvgo/folk-year-of-china)
@@ -26,7 +26,7 @@ Published by Terra Tempo (beontempo.com), produced by DVGO (deepvoyage.ai).
 
 ## Download the data
 
-Current version **2026.12**: 2 festivals, 2 occurrences in 2026, 4 public sources.
+Current version **2026.12**: 100 festivals, 100 occurrences in 2026, 107 public sources.
 
 | File | What it is for |
 |---|---|
@@ -45,8 +45,8 @@ Festival names are given in Chinese, with English names where we have them. Desc
 A festival can have several occurrences, in one year or across years. This version covers 2026, and every date has one of three statuses:
 
 - **Announced** (2): an organiser's notice, a government website or a news report directly supports the date.
-- **Derived** (0): converted from a verified lunar-calendar rule; `date_note` explains the conversion. Check the year's announcement before you travel.
-- **Unknown** (0): no publicly verifiable date was found for this year.
+- **Derived** (81): converted from a verified lunar-calendar rule; `date_note` explains the conversion. Check the year's announcement before you travel.
+- **Unknown** (17): no publicly verifiable date was found for this year.
 
 Heritage registers can confirm that a tradition exists; specific dates need a notice or report. Every fact can be traced to a row in the sources table. Each festival also links to its page on the website (`page_url`), with its location on the map.
 
