@@ -27,7 +27,7 @@ Version 2026.12, occurrences for 2026. All files are UTF-8. `festivals.json` hol
 | `tradition_rule` | Timing rule (JSON object: `text_zh`; lunar rules also have `lunar_month`, `lunar_day_start`, `lunar_day_end`) |
 | `tradition_source_ids` | Sources supporting the timing rule |
 | `frequency` | How often it is held, e.g. `annual-lunar` (yearly by the lunar calendar), `annual-solar` (yearly by the Gregorian calendar) |
-| `heritage` | Heritage listings (JSON array of `name`, `level`, `source_ids`) |
+| `heritage` | Heritage listings (JSON array of `name` as written in the register, `level` such as `national`, and `source_ids`). A listing shows that the tradition exists, not when it takes place in a given year |
 | `identity_source_ids` | Sources showing the festival exists under this name in this place |
 | `page_url` | The festival's page on the Folk Year of China website |
 

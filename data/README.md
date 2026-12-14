@@ -27,7 +27,7 @@
 | `tradition_rule` | 举办规律（JSON 对象：`text_zh` 文字说明；农历规律另有 `lunar_month`、`lunar_day_start`、`lunar_day_end`） |
 | `tradition_source_ids` | 支持举办规律的出处 ID |
 | `frequency` | 举办频次，如 `annual-lunar`（每年按农历）、`annual-solar`（每年按公历） |
-| `heritage` | 非遗身份（JSON 数组，每项含 `name` 名称、`level` 名录层级、`source_ids`） |
+| `heritage` | 非遗身份（JSON 数组，每项含 `name` 名录中的项目名称、`level` 名录层级（`national` 国家级）、`source_ids`）。列入名录说明这项传统存在，不代表某一年的举办日期 |
 | `identity_source_ids` | 证明这项节庆存在、名称与地区无误的出处 ID |
 | `page_url` | 该节庆在民俗节历网站上的详情页 |
 
