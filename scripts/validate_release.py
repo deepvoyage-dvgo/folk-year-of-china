@@ -13,8 +13,8 @@ import csv, json, os, re, sys
 SCHEMA_VERSION = '1.0'
 SITE = 'https://folk.beontempo.com/'
 FILES = {
-    'README.md', 'CONTRIBUTING.md', 'CITATION.cff', 'CHANGELOG.md', 'LICENSE', 'LICENSE-DATA', 'NOTICE', 'TRADEMARKS.md',
-    'licenses/cc-by-4.0-legalcode.txt', 'data/README.md', 'data/festivals.json', 'data/festivals.csv',
+    'README.md', 'README.en.md', 'CONTRIBUTING.md', 'CITATION.cff', 'CHANGELOG.md', 'LICENSE', 'LICENSE-DATA', 'NOTICE', 'TRADEMARKS.md',
+    'licenses/cc-by-4.0-legalcode.txt', 'data/README.md', 'data/README.en.md', 'data/festivals.json', 'data/festivals.csv',
     'data/occurrences.csv', 'data/sources.csv', 'data/lunar_months.csv', 'scripts/validate_release.py',
     '.github/ISSUE_TEMPLATE/correction.yml', '.github/ISSUE_TEMPLATE/new-festival.yml', '.github/workflows/validate-data.yml',
 }
@@ -209,7 +209,7 @@ def validate(root, release=False):
         text = rd(os.path.join(root, rel))
         for bad in FORBIDDEN_ANYWHERE:
             if bad in text: err('%s 含有不应公开的内容: %s' % (rel, bad))
-        if rel.startswith('data/') and rel != 'data/README.md':
+        if rel.startswith('data/') and not rel.startswith('data/README'):
             for k in FORBIDDEN_DATA_KEYS:
                 if k in text: err('%s 含有内部字段 %s' % (rel, k))
             if EMAIL_RE.search(text): err(rel + ' 含有邮箱地址')

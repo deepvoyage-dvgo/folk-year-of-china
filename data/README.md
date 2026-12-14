@@ -1,4 +1,4 @@
-# 数据说明 · Data dictionary
+# 数据说明 · [English](README.en.md)
 
 版本 2026.12，日程覆盖 2026 年。所有文件为 UTF-8 编码。`festivals.json` 包含全部内容；三张 CSV 是同一份数据的表格版本，可以用 `festival_id` 和出处 ID 关联。
 
