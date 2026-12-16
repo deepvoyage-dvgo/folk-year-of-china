@@ -1,101 +1,463 @@
 occurrence_id,festival_id,year,seq,date_status,start_date,end_date,date_note,source_ids
+anhui-chizhou-nuoxi-2026-01,anhui-chizhou-nuoxi,2026,1,unknown,,,,
+anhui-fengyang-huagu-2026-01,anhui-fengyang-huagu,2026,1,unknown,,,,
+anhui-huizhou-chengkan-yudeng-2026-01,anhui-huizhou-chengkan-yudeng,2026,1,unknown,,,,
+anhui-huizhou-qiyunshan-yudeng-2026-01,anhui-huizhou-qiyunshan-yudeng,2026,1,unknown,,,,
+anhui-jiuhuashan-miaohui-2026-01,anhui-jiuhuashan-miaohui,2026,1,derived,2026-09-10,2026-09-10,按农历丙午年七月廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15132""]"
+anhui-qimen-huizhou-ciji-2026-01,anhui-qimen-huizhou-ciji,2026,1,unknown,,,,
+anhui-shezhou-wangmantian-yudeng-2026-01,anhui-shezhou-wangmantian-yudeng,2026,1,derived,2026-03-01,2026-03-04,按农历丙午年正月十三至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""anhui-shezhou-wangmantian-yudeng-s1""]"
+anhui-shezhou-zhanqi-yudeng-2026-01,anhui-shezhou-zhanqi-yudeng,2026,1,unknown,,,,
+beijing-changdian-miaohui-2026-01,beijing-changdian-miaohui,2026,1,announced,2026-02-17,2026-02-23,,"[""beijing-changdian-miaohui-s1"",""beijing-changdian-miaohui-s2""]"
+beijing-ditan-miaohui-2026-01,beijing-ditan-miaohui,2026,1,derived,2026-02-17,2026-02-23,按农历丙午年正月初一至初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""beijing-ditan-miaohui-s1""]"
+beijing-dongyuemiao-2026-01,beijing-dongyuemiao,2026,1,unknown,,,,
 beijing-huairou-lianqiaofan-2026-01,beijing-huairou-lianqiaofan,2026,1,derived,2026-03-04,2026-03-04,按农历丙午年正月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15070""]"
+beijing-longtanhu-miaohui-2026-01,beijing-longtanhu-miaohui,2026,1,announced,2026-02-17,2026-02-23,,"[""beijing-ditan-miaohui-s1""]"
+beijing-miaofengshan-miaohui-2026-01,beijing-miaofengshan-miaohui,2026,1,derived,2026-05-17,2026-05-31,按农历丙午年四月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""beijing-miaofengshan-miaohui-s1""]"
 beijing-miyun-jiuqu-2026-01,beijing-miyun-jiuqu,2026,1,derived,2026-03-02,2026-03-04,按农历丙午年正月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15071""]"
+beijing-pinggu-yajishan-2026-01,beijing-pinggu-yajishan,2026,1,announced,2026-05-17,2026-06-03,,"[""beijing-pinggu-yajishan-s1""]"
 beijing-qianjuntai-fanhui-2026-01,beijing-qianjuntai-fanhui,2026,1,derived,2026-03-04,2026-03-04,按农历丙午年正月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15083""]"
+chongqing-dazu-baoding-2026-01,chongqing-dazu-baoding,2026,1,derived,2026-04-06,2026-04-06,按农历丙午年二月十九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15141""]"
+chongqing-fengdu-miaohui-2026-01,chongqing-fengdu-miaohui,2026,1,unknown,,,,
+chongqing-tongliang-longwu-2026-01,chongqing-tongliang-longwu,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""chongqing-tongliang-longwu-s1""]"
+chongqing-xiushan-huadeng-2026-01,chongqing-xiushan-huadeng,2026,1,unknown,,,,
+fujian-changting-naochuntian-2026-01,fujian-changting-naochuntian,2026,1,derived,2026-02-28,2026-02-28,按农历丙午年正月十二换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-changting-naochuntian-s1""]"
+fujian-fuzhou-aojiu-2026-01,fujian-fuzhou-aojiu,2026,1,derived,2026-03-17,2026-03-17,按农历丙午年正月廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-fuzhou-aojiu-s1""]"
 fujian-fuzhou-mawei-2026-01,fujian-fuzhou-mawei,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15074""]"
+fujian-fuzhou-youshen-2026-01,fujian-fuzhou-youshen,2026,1,derived,2026-02-17,2026-03-14,按农历丙午年正月初一至廿六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-fuzhou-youshen-s1""]"
+fujian-gutian-linshuigong-2026-01,fujian-gutian-linshuigong,2026,1,unknown,,,,
 fujian-jinjiang-dongshi-2026-01,fujian-jinjiang-dongshi,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15077""]"
+fujian-liancheng-gutian-2026-01,fujian-liancheng-gutian,2026,1,unknown,,,,
+fujian-liancheng-gutian-dalong-2026-01,fujian-liancheng-gutian-dalong,2026,1,derived,2026-03-03,2026-03-04,按农历丙午年正月十五至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-liancheng-gutian-dalong-s1""]"
+fujian-liancheng-luofang-gushi-2026-01,fujian-liancheng-luofang-gushi,2026,1,derived,2026-03-02,2026-03-03,按农历丙午年正月十四至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-liancheng-gutian-dalong-s1"",""fujian-liancheng-zougusi-s1""]"
+fujian-liancheng-zhixi-huadeng-2026-01,fujian-liancheng-zhixi-huadeng,2026,1,derived,2026-02-17,2026-02-22,按农历丙午年正月初一至初六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15078""]"
 fujian-liancheng-zougusi-2026-01,fujian-liancheng-zougusi,2026,1,derived,2026-03-02,2026-03-03,按农历丙午年正月十四至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-liancheng-zougusi-s1""]"
 fujian-nanan-yingdu-babadeng-2026-01,fujian-nanan-yingdu-babadeng,2026,1,derived,2026-02-27,2026-03-03,按农历丙午年正月十一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15108""]"
 fujian-ningde-fuding-shacheng-2026-01,fujian-ningde-fuding-shacheng,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15196""]"
 fujian-ningde-huotong-tiezhi-2026-01,fujian-ningde-huotong-tiezhi,2026,1,derived,2026-03-20,2026-03-20,按农历丙午年二月初二换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15194""]"
+fujian-ningde-huotong-xianshi-2026-01,fujian-ningde-huotong-xianshi,2026,1,derived,2026-03-20,2026-03-20,按农历丙午年二月初二换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-13782""]"
+fujian-ninghua-shibi-2026-01,fujian-ninghua-shibi,2026,1,unknown,,,,
+fujian-pingnan-shuangxi-tiezhi-2026-01,fujian-pingnan-shuangxi-tiezhi,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15195""]"
+fujian-putian-fengting-youdeng-2026-01,fujian-putian-fengting-youdeng,2026,1,unknown,,,,
+fujian-putian-meizhou-mazudan-2026-01,fujian-putian-meizhou-mazudan,2026,1,unknown,,,,
+fujian-putian-yuanxiao-2026-01,fujian-putian-yuanxiao,2026,1,unknown,,,,
+fujian-quanzhou-lantern-2026-01,fujian-quanzhou-lantern,2026,1,derived,2026-03-01,2026-03-08,按农历丙午年正月十三至二十换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-quanzhou-lantern-s1"",""ihchina-15076""]"
 fujian-quanzhou-naoyuanxiao-2026-01,fujian-quanzhou-naoyuanxiao,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15076""]"
+fujian-quanzhou-xunpu-zanxiang-2026-01,fujian-quanzhou-xunpu-zanxiang,2026,1,derived,2026-03-17,2026-03-17,按农历丙午年正月廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-quanzhou-xunpu-zanxiang-s1""]"
+fujian-shishi-hanjiang-poshui-2026-01,fujian-shishi-hanjiang-poshui,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-shishi-hanjiang-poshui-s1"",""ihchina-20203""]"
+fujian-xiamen-bobing-2026-01,fujian-xiamen-bobing,2026,1,unknown,,,,
+fujian-zhangzhou-bobing-2026-01,fujian-zhangzhou-bobing,2026,1,derived,2026-09-25,2026-09-25,按农历丙午年八月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""fujian-zhangzhou-bobing-s1"",""ihchina-14932""]"
+gansu-jingchuan-xiwangmu-2026-01,gansu-jingchuan-xiwangmu,2026,1,derived,2026-05-06,2026-05-06,按农历丙午年三月二十换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15152"",""gansu-jingchuan-xiwangmu-s1""]"
+gansu-labrang-fahui-2026-01,gansu-labrang-fahui,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""gansu-labrang-fahui-s1""]"
 gansu-langmusi-shaifo-2026-01,gansu-langmusi-shaifo,2026,1,derived,2026-03-01,2026-03-01,按农历丙午年正月十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""gansu-langmusi-shaifo-s1""]"
+gansu-lanzhou-taipinggu-2026-01,gansu-lanzhou-taipinggu,2026,1,unknown,,,,
+gansu-lintan-bahe-2026-01,gansu-lintan-bahe,2026,1,announced,2026-03-02,2026-03-04,正月十四至十六,"[""ihchina-23528"",""gansu-lintan-bahe-s1""]"
+gansu-linxia-songmingyan-2026-01,gansu-linxia-songmingyan,2026,1,derived,2026-07-19,2026-07-19,按农历丙午年六月初六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20078""]"
+gansu-minxian-huaerhui-2026-01,gansu-minxian-huaerhui,2026,1,derived,2026-07-01,2026-07-01,按农历丙午年五月十七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""gansu-minxian-huaerhui-s1"",""gansu-minxian-huaerhui-s2""]"
 gansu-qinan-nvwa-2026-01,gansu-qinan-nvwa,2026,1,unknown,,,,
+gansu-qingyang-xiangbao-2026-01,gansu-qingyang-xiangbao,2026,1,unknown,,,,
 gansu-tianshui-fuxi-2026-01,gansu-tianshui-fuxi,2026,1,derived,2026-06-27,2026-06-27,按农历丙午年五月十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14992""]"
+gansu-tianshui-fuxi-dadian-2026-01,gansu-tianshui-fuxi-dadian,2026,1,unknown,,,,
 gansu-xihe-qiqiao-2026-01,gansu-xihe-qiqiao,2026,1,unknown,,,,
 gansu-yongchang-wanzi-2026-01,gansu-yongchang-wanzi,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15079""]"
 gansu-zhouqu-dongshan-zhuan-2026-01,gansu-zhouqu-dongshan-zhuan,2026,1,unknown,,,,
+gansu-zhuanglang-gaotai-2026-01,gansu-zhuanglang-gaotai,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15206""]"
+guangdong-chaoyang-shuangzhong-2026-01,guangdong-chaoyang-shuangzhong,2026,1,unknown,,,,
+guangdong-chaoyang-yingge-2026-01,guangdong-chaoyang-yingge,2026,1,unknown,,,,
+guangdong-chaozhou-huadeng-2026-01,guangdong-chaozhou-huadeng,2026,1,derived,2026-03-01,2026-03-06,按农历丙午年正月十三至十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14070"",""guangdong-chaozhou-huadeng-s1""]"
 guangdong-chaozhou-qinglong-2026-01,guangdong-chaozhou-qinglong,2026,1,derived,2026-03-12,2026-03-12,按农历丙午年正月廿四换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-chaozhou-qinglong-s1""]"
+guangdong-chaozhou-zouzhexiang-2026-01,guangdong-chaozhou-zouzhexiang,2026,1,derived,2026-03-04,2026-03-04,按农历丙午年正月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-chaozhou-zouzhexiang-s1"",""guangdong-chaozhou-zouzhexiang-s2""]"
 guangdong-dongguan-chashan-youyuan-2026-01,guangdong-dongguan-chashan-youyuan,2026,1,derived,2026-05-11,2026-05-13,按农历丙午年三月廿五至廿七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23885""]"
+guangdong-dongguan-longzhoujing-2026-01,guangdong-dongguan-longzhoujing,2026,1,unknown,,,,
+guangdong-dongguan-qingxi-qilin-2026-01,guangdong-dongguan-qingxi-qilin,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14167"",""guangdong-dongguan-qingxi-qilin-s1""]"
+guangdong-fengshun-puzhai-huolong-2026-01,guangdong-fengshun-puzhai-huolong,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-fengshun-puzhai-huolong-s1"",""guangdong-fengshun-puzhai-huolong-s2"",""guangdong-fengshun-puzhai-huolong-s3""]"
+guangdong-foshan-biejiao-longzhou-2026-01,guangdong-foshan-biejiao-longzhou,2026,1,unknown,,,,
+guangdong-foshan-qiuse-2026-01,guangdong-foshan-qiuse,2026,1,announced,2026-10-23,2026-10-26,,"[""guangdong-foshan-qiuse-s1""]"
+guangdong-foshan-xingtongji-2026-01,guangdong-foshan-xingtongji,2026,1,derived,2026-03-02,2026-03-04,按农历丙午年正月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-foshan-xingtongji-s1"",""guangdong-foshan-xingtongji-s2"",""guangdong-foshan-xingtongji-s3""]"
+guangdong-foshan-zumiao-beidi-2026-01,guangdong-foshan-zumiao-beidi,2026,1,unknown,,,,
+guangdong-gaoyao-chunshe-2026-01,guangdong-gaoyao-chunshe,2026,1,unknown,,,,
+guangdong-guangzhou-boluodan-2026-01,guangdong-guangzhou-boluodan,2026,1,unknown,,,,
 guangdong-guangzhou-huashi-2026-01,guangdong-guangzhou-huashi,2026,1,announced,2026-02-13,2026-02-17,越秀西湖花市：2月13日（腊月廿六）8:30 至 2月17日（正月初一）凌晨2:00。其他各区花市日期不同。,"[""ycwb-gz-flower-fairs-2026""]"
+guangdong-guangzhou-yuexiu-2026-01,guangdong-guangzhou-yuexiu,2026,1,announced,2026-01-30,2026-03-08,,"[""guangdong-guangzhou-yuexiu-s1""]"
+guangdong-guangzhou-zhucun-qiqiao-2026-01,guangdong-guangzhou-zhucun-qiqiao,2026,1,announced,2026-08-13,2026-08-19,,"[""guangdong-guangzhou-zhucun-qiqiao-s1"",""guangdong-guangzhou-zhucun-qiqiao-s2""]"
+guangdong-guanyin-kaiku-2026-01,guangdong-guanyin-kaiku,2026,1,derived,2026-03-14,2026-03-14,按农历丙午年正月廿六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-guanyin-kaiku-s1"",""guangdong-guanyin-kaiku-s2""]"
+guangdong-huizhou-xihu-dengshi-2026-01,guangdong-huizhou-xihu-dengshi,2026,1,unknown,,,,
+guangdong-jiangmen-hetang-shalong-2026-01,guangdong-jiangmen-hetang-shalong,2026,1,unknown,,,,
 guangdong-jieyang-chenghuang-2026-01,guangdong-jieyang-chenghuang,2026,1,derived,2026-03-11,2026-03-11,按农历丙午年正月廿三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-jieyang-chenghuang-s1""]"
+guangdong-jieyang-qiaolin-shaolong-2026-01,guangdong-jieyang-qiaolin-shaolong,2026,1,unknown,,,,
+guangdong-kaiping-pancun-2026-01,guangdong-kaiping-pancun,2026,1,unknown,,,,
+guangdong-liannan-shuagetang-2026-01,guangdong-liannan-shuagetang,2026,1,announced,2026-11-24,2026-11-24,,"[""ihchina-15003"",""guangdong-liannan-shuagetang-s1""]"
+guangdong-panyu-shawan-2026-01,guangdong-panyu-shawan,2026,1,announced,2026-04-19,2026-04-19,,"[""guangdong-panyu-shawan-s1""]"
+guangdong-puning-tiaohuodun-2026-01,guangdong-puning-tiaohuodun,2026,1,derived,2026-03-03,2026-03-04,按农历丙午年正月十五至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-puning-tiaohuodun-s1""]"
+guangdong-puning-yingge-2026-01,guangdong-puning-yingge,2026,1,derived,2026-02-17,2026-02-23,按农历丙午年正月初一至初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12902""]"
+guangdong-shantou-chenghai-saidazhu-2026-01,guangdong-shantou-chenghai-saidazhu,2026,1,derived,2026-03-05,2026-03-06,按农历丙午年正月十七至十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangdong-shantou-chenghai-saidazhu-s1"",""guangdong-shantou-chenghai-saidazhu-s2""]"
+guangdong-shanwei-gundijinlong-2026-01,guangdong-shanwei-gundijinlong,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12831""]"
 guangdong-shanwei-luhe-gaojing-2026-01,guangdong-shanwei-luhe-gaojing,2026,1,derived,2026-02-26,2026-03-03,按农历丙午年正月初十至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15202""]"
 guangdong-taishan-fushi-piaose-2026-01,guangdong-taishan-fushi-piaose,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15200""]"
+guangdong-wuchuan-nianli-2026-01,guangdong-wuchuan-nianli,2026,1,unknown,,,,
 guangdong-wuchuan-piaose-2026-01,guangdong-wuchuan-piaose,2026,1,derived,2026-03-03,2026-03-05,按农历丙午年正月十五至十七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15201""]"
+guangdong-yangjiang-kaijie-2026-01,guangdong-yangjiang-kaijie,2026,1,announced,2026-08-15,2026-08-17,,"[""guangdong-yangjiang-kaijie-s1"",""guangdong-yangjiang-kaijie-s2""]"
+guangdong-zhanjiang-renlongwu-2026-01,guangdong-zhanjiang-renlongwu,2026,1,unknown,,,,
 guangdong-zhanjiang-suixi-xingshi-2026-01,guangdong-zhanjiang-suixi-xingshi,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12871""]"
+guangdong-zhaoqing-longmudan-2026-01,guangdong-zhaoqing-longmudan,2026,1,unknown,,,,
+guangdong-zhongshan-xiaolan-juhua-2026-01,guangdong-zhongshan-xiaolan-juhua,2026,1,unknown,,,,
 guangdong-zhongshan-yakou-piaose-2026-01,guangdong-zhongshan-yakou-piaose,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15203""]"
+guangxi-beihai-qiaogang-kaihai-2026-01,guangxi-beihai-qiaogang-kaihai,2026,1,announced,2026-08-16,2026-08-20,,"[""guangxi-beihai-qiaogang-kaihai-s1"",""guangxi-beihai-qiaogang-kaihai-s2""]"
+guangxi-daxin-nongdongjie-2026-01,guangxi-daxin-nongdongjie,2026,1,unknown,,,,
+guangxi-donglan-maguajie-2026-01,guangxi-donglan-maguajie,2026,1,announced,2026-02-17,2026-03-20,按名录：正月初一至二月初二,"[""ihchina-14956""]"
+guangxi-dongxing-jingzu-hajie-2026-01,guangxi-dongxing-jingzu-hajie,2026,1,derived,2026-07-23,2026-07-23,按农历丙午年六月初十换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14942""]"
 guangxi-duan-yaozu-zhuzhu-2026-01,guangxi-duan-yaozu-zhuzhu,2026,1,derived,2026-07-13,2026-07-13,按农历丙午年五月廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23609""]"
+guangxi-fuchuan-zhalong-2026-01,guangxi-fuchuan-zhalong,2026,1,derived,2026-02-26,2026-03-03,按农历丙午年正月初十至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangxi-fuchuan-zhalong-s1""]"
+guangxi-gongcheng-panwangjie-2026-01,guangxi-gongcheng-panwangjie,2026,1,derived,2026-11-24,2026-11-24,按农历丙午年十月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14955""]"
+guangxi-longji-kaigengjie-2026-01,guangxi-longji-kaigengjie,2026,1,announced,2026-05-02,2026-05-02,,"[""guangxi-longji-kaigengjie-s1""]"
+guangxi-longlin-tiaopo-2026-01,guangxi-longlin-tiaopo,2026,1,announced,2026-02-18,2026-03-02,,"[""guangxi-longlin-tiaopo-s1""]"
+guangxi-longsheng-hongyao-shaiyi-2026-01,guangxi-longsheng-hongyao-shaiyi,2026,1,derived,2026-07-19,2026-07-19,按农历丙午年六月初六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangxi-longsheng-hongyao-shaiyi-s1"",""guangxi-longsheng-hongyao-shaiyi-s2""]"
 guangxi-luocheng-zoupo-2026-01,guangxi-luocheng-zoupo,2026,1,unknown,,,,
 guangxi-nanning-binyang-paolongjie-2026-01,guangxi-nanning-binyang-paolongjie,2026,1,derived,2026-02-27,2026-02-27,按农历丙午年正月十一换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15095""]"
 guangxi-qinzhou-tiaolingtou-2026-01,guangxi-qinzhou-tiaolingtou,2026,1,derived,2026-08-25,2026-08-27,按农历丙午年七月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15168""]"
+guangxi-rongshui-poshui-2026-01,guangxi-rongshui-poshui,2026,1,derived,2026-02-19,2026-03-05,按农历丙午年正月初三至十七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangxi-rongshui-poshui-s1""]"
+guangxi-sanjiang-huapaojie-2026-01,guangxi-sanjiang-huapaojie,2026,1,derived,2026-04-19,2026-04-19,按农历丙午年三月初三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangxi-sanjiang-huapaojie-s1""]"
+guangxi-sanyuesan-gexu-2026-01,guangxi-sanyuesan-gexu,2026,1,unknown,,,,
+guangxi-tiandeng-shuangjiangjie-2026-01,guangxi-tiandeng-shuangjiangjie,2026,1,unknown,,,,
+guangxi-tianyang-buluotuo-2026-01,guangxi-tianyang-buluotuo,2026,1,derived,2026-04-19,2026-04-19,按农历丙午年三月初三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guangxi-tianyang-buluotuo-s1""]"
+guangxi-yangshuo-yuhuojie-2026-01,guangxi-yangshuo-yuhuojie,2026,1,unknown,,,,
 guangxi-ziyuan-hedengjie-2026-01,guangxi-ziyuan-hedengjie,2026,1,derived,2026-08-26,2026-08-26,按农历丙午年七月十四换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15278""]"
+guizhou-anshun-dixi-2026-01,guizhou-anshun-dixi,2026,1,unknown,,,,
 guizhou-anshun-miaozu-tiaohua-2026-01,guizhou-anshun-miaozu-tiaohua,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15097""]"
+guizhou-anshun-tunbao-taiwanggong-2026-01,guizhou-anshun-tunbao-taiwanggong,2026,1,unknown,,,,
+guizhou-buyi-liuyueliu-2026-01,guizhou-buyi-liuyueliu,2026,1,derived,2026-07-19,2026-07-19,按农历丙午年六月初六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guizhou-buyi-liuyueliu-s1""]"
+guizhou-congjiang-dage-2026-01,guizhou-congjiang-dage,2026,1,announced,2026-11-29,2026-11-30,第十九届,"[""guizhou-congjiang-dage-s1""]"
 guizhou-dejiang-zhalong-2026-01,guizhou-dejiang-zhalong,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23875""]"
+guizhou-gulong-jiuyue-lusheng-2026-01,guizhou-gulong-jiuyue-lusheng,2026,1,derived,2026-11-05,2026-11-07,按农历丙午年九月廿七至廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guizhou-gulong-jiuyue-lusheng-s1"",""guizhou-gulong-jiuyue-lusheng-s2""]"
+guizhou-hezhang-huobajie-2026-01,guizhou-hezhang-huobajie,2026,1,announced,2026-07-24,2026-07-26,赫章主会场,"[""guizhou-hezhang-huobajie-s1"",""guizhou-hezhang-huobajie-s2""]"
+guizhou-kaili-xianglushan-2026-01,guizhou-kaili-xianglushan,2026,1,derived,2026-08-01,2026-08-01,按农历丙午年六月十九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guizhou-kaili-xianglushan-s1""]"
+guizhou-kaili-zhouxiganlan-2026-01,guizhou-kaili-zhouxiganlan,2026,1,unknown,,,,
+guizhou-leishan-miaonian-2026-01,guizhou-leishan-miaonian,2026,1,announced,2026-11-01,2026-12-02,开幕式与万人巡游 11-12,"[""guizhou-leishan-miaonian-s1"",""guizhou-leishan-miaonian-s2"",""ihchina-15117""]"
+guizhou-liping-dongnian-2026-01,guizhou-liping-dongnian,2026,1,unknown,,,,
+guizhou-miao-chixinjie-2026-01,guizhou-miao-chixinjie,2026,1,announced,2026-07-16,2026-07-16,西江千户苗寨；各寨日期不同,"[""guizhou-miao-chixinjie-s1""]"
+guizhou-miaozu-siyueba-2026-01,guizhou-miaozu-siyueba,2026,1,unknown,,,,
+guizhou-qiandongnan-miaonian-2026-01,guizhou-qiandongnan-miaonian,2026,1,unknown,,,,
+guizhou-qianxinan-chabai-2026-01,guizhou-qianxinan-chabai,2026,1,derived,2026-08-03,2026-08-03,按农历丙午年六月廿一换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14963""]"
+guizhou-rongjiang-samajie-2026-01,guizhou-rongjiang-samajie,2026,1,unknown,,,,
+guizhou-sandu-shuizu-duanjie-2026-01,guizhou-sandu-shuizu-duanjie,2026,1,unknown,,,,
 guizhou-shiqian-maolong-2026-01,guizhou-shiqian-maolong,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14969""]"
+guizhou-shiqian-shuochun-2026-01,guizhou-shiqian-shuochun,2026,1,unknown,,,,
+guizhou-taijiang-dumulongzhou-2026-01,guizhou-taijiang-dumulongzhou,2026,1,derived,2026-07-08,2026-07-11,按农历丙午年五月廿四至廿七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""guizhou-taijiang-dumulongzhou-s1"",""guizhou-taijiang-dumulongzhou-s2""]"
+guizhou-taijiang-fanpai-mugu-2026-01,guizhou-taijiang-fanpai-mugu,2026,1,unknown,,,,
 guizhou-taijiang-wulongxuhua-2026-01,guizhou-taijiang-wulongxuhua,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23876""]"
+guizhou-taijiang-zimeijie-2026-01,guizhou-taijiang-zimeijie,2026,1,unknown,,,,
 guizhou-zhenyuan-baojing-sanyue-2026-01,guizhou-zhenyuan-baojing-sanyue,2026,1,derived,2026-04-19,2026-04-19,按农历丙午年三月初三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14952""]"
+guizhou-zhenyuan-longzhou-2026-01,guizhou-zhenyuan-longzhou,2026,1,announced,2026-06-19,2026-06-21,,"[""guizhou-zhenyuan-longzhou-s1"",""guizhou-zhenyuan-longzhou-s2""]"
+hainan-baoting-xishui-2026-01,hainan-baoting-xishui,2026,1,announced,2026-08-19,,开幕日；结束日未公布,"[""hainan-baoting-xishui-s1"",""hainan-baoting-xishui-s2""]"
+hainan-danzhou-tiaosheng-2026-01,hainan-danzhou-tiaosheng,2026,1,unknown,,,,
 hainan-haikou-tianhou-2026-01,hainan-haikou-tianhou,2026,1,derived,2026-05-09,2026-05-09,按农历丙午年三月廿三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20007""]"
+hainan-haikou-xianfuren-2026-01,hainan-haikou-xianfuren,2026,1,unknown,,,,
+hainan-sanyuesan-lizumiao-2026-01,hainan-sanyuesan-lizumiao,2026,1,announced,2026-04-19,2026-04-21,,"[""hainan-sanyuesan-lizumiao-s1"",""hainan-sanyuesan-lizumiao-s2""]"
+hebei-anguo-yaowang-2026-01,hebei-anguo-yaowang,2026,1,derived,2026-06-13,2026-06-13,按农历丙午年四月廿八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15036""]"
+hebei-anxin-quantou-2026-01,hebei-anxin-quantou,2026,1,derived,2026-03-01,2026-03-04,按农历丙午年正月十三至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hebei-anxin-quantou-s1""]"
 hebei-chengde-kuancheng-beigan-2026-01,hebei-chengde-kuancheng-beigan,2026,1,unknown,,,,
+hebei-handan-nuwa-2026-01,hebei-handan-nuwa,2026,1,unknown,,,,
 hebei-handan-weizi-dengzhen-2026-01,hebei-handan-weizi-dengzhen,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15104""]"
+hebei-jingxing-lahua-2026-01,hebei-jingxing-lahua,2026,1,unknown,,,,
 hebei-longyao-zepan-2026-01,hebei-longyao-zepan,2026,1,unknown,,,,
+hebei-luanping-lunhua-2026-01,hebei-luanping-lunhua,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15084""]"
+hebei-qinhuangdao-laolongtou-2026-01,hebei-qinhuangdao-laolongtou,2026,1,announced,2026-03-20,2026-03-22,,"[""hebei-qinhuangdao-laolongtou-s1""]"
+hebei-shengfang-huahui-2026-01,hebei-shengfang-huahui,2026,1,derived,2026-02-17,2026-03-04,按农历丙午年正月初一至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15105"",""hebei-shengfang-huahui-s1""]"
+hebei-wuan-guangnuo-2026-01,hebei-wuan-guangnuo,2026,1,derived,2026-03-02,2026-03-04,按农历丙午年正月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-13376""]"
 hebei-xushui-wushi-2026-01,hebei-xushui-wushi,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12866""]"
 hebei-yuxian-baidengshan-2026-01,hebei-yuxian-baidengshan,2026,1,derived,2026-03-02,2026-03-04,按农历丙午年正月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15072""]"
+hebei-yuxian-dashuhua-2026-01,hebei-yuxian-dashuhua,2026,1,unknown,,,,
 heilongjiang-aihui-shangyuan-2026-01,heilongjiang-aihui-shangyuan,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23872""]"
+heilongjiang-gulunmutajie-2026-01,heilongjiang-gulunmutajie,2026,1,unknown,,,,
+heilongjiang-harbin-ice-2026-01,heilongjiang-harbin-ice,2026,1,unknown,,,,
+heilongjiang-hezhe-wurigong-2026-01,heilongjiang-hezhe-wurigong,2026,1,unknown,,,,
+heilongjiang-manzu-banjinjie-2026-01,heilongjiang-manzu-banjinjie,2026,1,derived,2026-11-21,2026-11-21,按农历丙午年十月十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""heilongjiang-manzu-banjinjie-s1""]"
+heilongjiang-wudalianchi-shengshui-2026-01,heilongjiang-wudalianchi-shengshui,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20205""]"
+henan-baofeng-majie-2026-01,henan-baofeng-majie,2026,1,announced,2026-02-27,2026-03-04,正月十一至十六,"[""henan-baofeng-majie-s1"",""henan-baofeng-majie-s2"",""henan-baofeng-majie-s3""]"
+henan-huaiyang-taihaoling-2026-01,henan-huaiyang-taihaoling,2026,1,unknown,,,,
+henan-junxian-gumiaohui-2026-01,henan-junxian-gumiaohui,2026,1,unknown,,,,
+henan-kaifeng-dasong-miaohui-2026-01,henan-kaifeng-dasong-miaohui,2026,1,unknown,,,,
+henan-kaifeng-juhua-2026-01,henan-kaifeng-juhua,2026,1,unknown,,,,
+henan-kaifeng-pangu-2026-01,henan-kaifeng-pangu,2026,1,unknown,,,,
 henan-luoyang-mudan-2026-01,henan-luoyang-mudan,2026,1,announced,2026-04-01,2026-04-30,第43届中国洛阳牡丹文化节，4月1日开幕，4月30日闭幕。,"[""henan-gov-luoyang-peony-2026-open"",""xinhua-luoyang-peony-2026-close""]"
+henan-neixiang-dachunniu-2026-01,henan-neixiang-dachunniu,2026,1,unknown,,,,
+henan-queshan-datiehua-2026-01,henan-queshan-datiehua,2026,1,unknown,,,,
 henan-shangcai-chongyang-2026-01,henan-shangcai-chongyang,2026,1,derived,2026-10-18,2026-10-18,按农历丙午年九月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14941""]"
+henan-shangqiu-huoshen-2026-01,henan-shangqiu-huoshen,2026,1,derived,2026-02-23,2026-02-23,按农历丙午年正月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23883""]"
+henan-xinzheng-baizu-2026-01,henan-xinzheng-baizu,2026,1,derived,2026-04-19,2026-04-19,按农历丙午年三月初三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""henan-xinzheng-baizu-s1"",""henan-xinzheng-baizu-s2""]"
 hongkong-apleichau-hongshing-2026-01,hongkong-apleichau-hongshing,2026,1,derived,2026-03-31,2026-03-31,按农历丙午年二月十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-apleichau-hongshing-s1""]"
+hongkong-cheungchau-buncarnival-2026-01,hongkong-cheungchau-buncarnival,2026,1,derived,2026-05-21,2026-05-25,按农历丙午年四月初五至初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-cheungchau-buncarnival-s1"",""hongkong-cheungchau-buncarnival-s2""]"
+hongkong-chiuchow-yulan-2026-01,hongkong-chiuchow-yulan,2026,1,unknown,,,,
+hongkong-dakeng-wuhuolong-2026-01,hongkong-dakeng-wuhuolong,2026,1,derived,2026-09-24,2026-09-26,按农历丙午年八月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-dakeng-wuhuolong-s1"",""hongkong-dakeng-wuhuolong-s2""]"
 hongkong-shaikwan-tamkung-2026-01,hongkong-shaikwan-tamkung,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-shaikwan-tamkung-s1"",""hongkong-shaikwan-tamkung-s2""]"
+hongkong-shatin-chegungdan-2026-01,hongkong-shatin-chegungdan,2026,1,announced,2026-02-18,2026-02-18,正月初二车公诞,"[""hongkong-shatin-chegungdan-s1"",""hongkong-shatin-chegungdan-s2""]"
+hongkong-tai-o-dragonboat-2026-01,hongkong-tai-o-dragonboat,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-tai-o-dragonboat-s1"",""hongkong-tai-o-dragonboat-s2""]"
+hongkong-tinhou-birthday-2026-01,hongkong-tinhou-birthday,2026,1,derived,2026-05-09,2026-05-09,按农历丙午年三月廿三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-tinhou-birthday-s1"",""hongkong-tinhou-birthday-s2""]"
+hongkong-yuanxiao-caideng-2026-01,hongkong-yuanxiao-caideng,2026,1,unknown,,,,
+hongkong-yuenlong-tinhow-2026-01,hongkong-yuenlong-tinhow,2026,1,derived,2026-05-09,2026-05-09,按农历丙午年三月廿三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hongkong-yuenlong-tinhow-s1"",""hongkong-yuenlong-tinhow-s2""]"
 hubei-dangyang-guanling-2026-01,hubei-dangyang-guanling,2026,1,derived,2026-06-27,2026-06-27,按农历丙午年五月十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15135""]"
+hubei-enshi-nverhui-2026-01,hubei-enshi-nverhui,2026,1,derived,2026-08-19,2026-08-25,按农历丙午年七月初七至十三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hubei-enshi-nverhui-s1"",""hubei-enshi-nverhui-s2""]"
+hubei-ezhou-baijielong-2026-01,hubei-ezhou-baijielong,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23874""]"
 hubei-ezhou-zelin-hanlongzhou-2026-01,hubei-ezhou-zelin-hanlongzhou,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20201""]"
 hubei-huangshi-wanggui-2026-01,hubei-huangshi-wanggui,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23655""]"
 hubei-huangshi-xisai-2026-01,hubei-huangshi-xisai,2026,1,derived,2026-06-19,2026-07-02,按农历丙午年五月初五至十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20213""]"
+hubei-laifeng-baishou-2026-01,hubei-laifeng-baishou,2026,1,unknown,,,,
 hubei-qianjiang-denghui-2026-01,hubei-qianjiang-denghui,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23878""]"
+hubei-suizhou-yandi-2026-01,hubei-suizhou-yandi,2026,1,derived,2026-06-11,2026-06-11,按农历丙午年四月廿六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hubei-suizhou-yandi-s1"",""hubei-suizhou-yandi-s2""]"
+hubei-wudangshan-miaohui-2026-01,hubei-wudangshan-miaohui,2026,1,unknown,,,,
+hubei-wuhan-guiyuan-2026-01,hubei-wuhan-guiyuan,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15134""]"
+hubei-yuanan-leizu-2026-01,hubei-yuanan-leizu,2026,1,unknown,,,,
 hubei-yunxi-qixi-2026-01,hubei-yunxi-qixi,2026,1,derived,2026-08-19,2026-08-19,按农历丙午年七月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14930""]"
+hubei-zigui-duanwu-2026-01,hubei-zigui-duanwu,2026,1,unknown,,,,
+hunan-anren-ganfenshe-2026-01,hunan-anren-ganfenshe,2026,1,unknown,,,,
+hunan-changsha-huogongdian-2026-01,hunan-changsha-huogongdian,2026,1,announced,2026-02-16,2026-02-21,除夕至正月初五,"[""ihchina-15126"",""hunan-changsha-huogongdian-s1""]"
+hunan-chengbu-shangejie-2026-01,hunan-chengbu-shangejie,2026,1,announced,2026-07-16,2026-07-20,,"[""hunan-chengbu-shangejie-s1"",""hunan-chengbu-shangejie-s2""]"
 hunan-daoxian-longchuan-2026-01,hunan-daoxian-longchuan,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23862""]"
+hunan-huaihua-tongdao-lusheng-2026-01,hunan-huaihua-tongdao-lusheng,2026,1,derived,2026-09-25,2026-09-25,按农历丙午年八月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12728""]"
+hunan-huayuan-ganqiujie-2026-01,hunan-huayuan-ganqiujie,2026,1,announced,2026-08-06,2026-08-08,,"[""hunan-huayuan-ganqiujie-s1"",""hunan-huayuan-ganqiujie-s2""]"
+hunan-jianghua-ganniao-2026-01,hunan-jianghua-ganniao,2026,1,unknown,,,,
+hunan-jishou-ganghuo-shaolong-2026-01,hunan-jishou-ganghuo-shaolong,2026,1,unknown,,,,
+hunan-jishou-siyueba-2026-01,hunan-jishou-siyueba,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hunan-jishou-siyueba-s1"",""ihchina-15099""]"
 hunan-lianyuan-zhumei-2026-01,hunan-lianyuan-zhumei,2026,1,unknown,,,,
+hunan-miluo-changle-gushi-2026-01,hunan-miluo-changle-gushi,2026,1,unknown,,,,
+hunan-miluo-duanwu-longzhou-2026-01,hunan-miluo-duanwu-longzhou,2026,1,unknown,,,,
+hunan-nanyue-miaohui-2026-01,hunan-nanyue-miaohui,2026,1,unknown,,,,
 hunan-suining-miaozu-siyueba-2026-01,hunan-suining-miaozu-siyueba,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15098""]"
+hunan-tujia-gannian-2026-01,hunan-tujia-gannian,2026,1,announced,2026-02-15,2026-02-15,除夕前一天（腊月二十八）,"[""hunan-tujia-gannian-s1"",""hunan-tujia-gannian-s2""]"
+hunan-xiangxi-huayuan-miaonian-2026-01,hunan-xiangxi-huayuan-miaonian,2026,1,unknown,,,,
+hunan-xiangxi-shebari-2026-01,hunan-xiangxi-shebari,2026,1,unknown,,,,
 hunan-yanling-yandi-miao-2026-01,hunan-yanling-yandi-miao,2026,1,derived,2026-10-18,2026-10-18,按农历丙午年九月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""hunan-yanling-yandi-miao-s1""]"
 hunan-yizhang-yegushi-2026-01,hunan-yizhang-yegushi,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15211""]"
+hunan-yuanling-longzhou-2026-01,hunan-yuanling-longzhou,2026,1,derived,2026-06-15,2026-06-19,按农历丙午年五月初一至初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-13877""]"
 hunan-zixing-huanpanwang-2026-01,hunan-zixing-huanpanwang,2026,1,unknown,,,,
 jiangsu-jintan-taige-2026-01,jiangsu-jintan-taige,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15190""]"
+jiangsu-nanjing-qinhai-denghui-2026-01,jiangsu-nanjing-qinhai-denghui,2026,1,derived,2026-02-17,2026-03-06,按农历丙午年正月初一至十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""jiangsu-nanjing-qinhai-denghui-s1"",""jiangsu-nanjing-qinhai-denghui-s2""]"
+jiangsu-suzhou-dongzhi-2026-01,jiangsu-suzhou-dongzhi,2026,1,announced,2026-12-22,2026-12-22,,"[""jiangsu-suzhou-dongzhi-s1""]"
 jiangsu-suzhou-duanwu-2026-01,jiangsu-suzhou-duanwu,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20214""]"
 jiangsu-suzhou-shengtang-2026-01,jiangsu-suzhou-shengtang,2026,1,unknown,,,,
+jiangsu-suzhou-yashenxian-2026-01,jiangsu-suzhou-yashenxian,2026,1,derived,2026-05-30,2026-05-30,按农历丙午年四月十四换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""jiangsu-suzhou-yashenxian-s1""]"
+jiangsu-taizhou-qintong-huichuan-2026-01,jiangsu-taizhou-qintong-huichuan,2026,1,unknown,,,,
+jiangsu-wuxi-taibo-2026-01,jiangsu-wuxi-taibo,2026,1,derived,2026-02-25,2026-02-25,按农历丙午年正月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""jiangsu-wuxi-taibo-s1""]"
+jiangsu-xinghua-maoshan-huichuan-2026-01,jiangsu-xinghua-maoshan-huichuan,2026,1,unknown,,,,
+jiangxi-fuzhou-nanfeng-nanwu-2026-01,jiangxi-fuzhou-nanfeng-nanwu,2026,1,derived,2026-02-17,2026-03-06,按农历丙午年正月初一至十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""jiangxi-fuzhou-nanfeng-nanwu-s1"",""ihchina-12890""]"
+jiangxi-jian-shaota-2026-01,jiangxi-jian-shaota,2026,1,derived,2026-09-25,2026-09-25,按农历丙午年八月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""jiangxi-jian-shaota-s1"",""jiangxi-jian-shaota-s2""]"
 jiangxi-lichuan-wubaishi-2026-01,jiangxi-lichuan-wubaishi,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12886""]"
 jiangxi-meibei-caiqing-2026-01,jiangxi-meibei-caiqing,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23892""]"
 jiangxi-nanchang-shangban-2026-01,jiangxi-nanchang-shangban,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15082""]"
+jiangxi-nanfeng-nuo-2026-01,jiangxi-nanfeng-nuo,2026,1,unknown,,,,
 jiangxi-nankang-changchuan-2026-01,jiangxi-nankang-changchuan,2026,1,unknown,,,,
 jiangxi-shicheng-denghui-2026-01,jiangxi-shicheng-denghui,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15109""]"
+jiangxi-wuyuan-shaiqiu-2026-01,jiangxi-wuyuan-shaiqiu,2026,1,unknown,,,,
+jiangxi-xishan-wanshou-2026-01,jiangxi-xishan-wanshou,2026,1,derived,2026-09-11,2026-09-25,按农历丙午年八月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15133""]"
+jilin-jilin-beishan-2026-01,jilin-jilin-beishan,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15129""]"
+jilin-songyuan-chaganhu-dongbu-2026-01,jilin-songyuan-chaganhu-dongbu,2026,1,unknown,,,,
+jilin-yanbian-duanwujie-2026-01,jilin-yanbian-duanwujie,2026,1,announced,2026-06-19,2026-06-21,,"[""jilin-yanbian-duanwujie-s1""]"
 liaoning-chaoyang-tianchengguan-2026-01,liaoning-chaoyang-tianchengguan,2026,1,derived,2026-03-03,2026-03-04,按农历丙午年正月十五至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23880""]"
 liaoning-chaoyang-zhuluke-2026-01,liaoning-chaoyang-zhuluke,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23871""]"
+liaoning-haicheng-gaoqiao-2026-01,liaoning-haicheng-gaoqiao,2026,1,derived,2026-03-01,2026-03-04,按农历丙午年正月十三至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12905""]"
+liaoning-shenyang-huangsisi-2026-01,liaoning-shenyang-huangsisi,2026,1,unknown,,,,
 liaoning-tieling-chaoxian-qiuxi-2026-01,liaoning-tieling-chaoxian-qiuxi,2026,1,derived,2026-09-25,2026-09-25,按农历丙午年八月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14937""]"
+macao-yuhang-zuilongjie-2026-01,macao-yuhang-zuilongjie,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""macao-yuhang-zuilongjie-s1"",""macao-yuhang-zuilongjie-s2""]"
+macau-mazubirthday-2026-01,macau-mazubirthday,2026,1,unknown,,,,
+macau-nezha-xunyou-2026-01,macau-nezha-xunyou,2026,1,derived,2026-07-02,2026-07-02,按农历丙午年五月十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15180""]"
+macau-tudi-birthday-2026-01,macau-tudi-birthday,2026,1,derived,2026-03-20,2026-03-20,按农历丙午年二月初二换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""macau-tudi-birthday-s1""]"
+macau-xinchun-huache-2026-01,macau-xinchun-huache,2026,1,announced,2026-02-19,2026-03-08,首场巡游 02-19，系列活动至 03-08,"[""macau-xinchun-huache-s1"",""macau-xinchun-huache-s2""]"
 neimenggu-bayinjurihe-2026-01,neimenggu-bayinjurihe,2026,1,unknown,,,,
+neimenggu-hulunbeier-ewenki-sebin-2026-01,neimenggu-hulunbeier-ewenki-sebin,2026,1,unknown,,,,
+neimenggu-hulunbeier-nadamu-2026-01,neimenggu-hulunbeier-nadamu,2026,1,unknown,,,,
+neimenggu-jiaoaodasai-2026-01,neimenggu-jiaoaodasai,2026,1,unknown,,,,
+neimenggu-jihuo-2026-01,neimenggu-jihuo,2026,1,unknown,,,,
+neimenggu-munai-airag-2026-01,neimenggu-munai-airag,2026,1,unknown,,,,
+neimenggu-nadamu-2026-01,neimenggu-nadamu,2026,1,announced,2026-07-18,2026-07-20,内蒙古自治区那达慕,"[""neimenggu-nadamu-s1"",""neimenggu-nadamu-s2""]"
+neimenggu-tumote-naoge-2026-01,neimenggu-tumote-naoge,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15189""]"
+neimenggu-xilingol-nadamu-2026-01,neimenggu-xilingol-nadamu,2026,1,unknown,,,,
+ningxia-guyuan-huaer-2026-01,ningxia-guyuan-huaer,2026,1,unknown,,,,
+ningxia-longde-shehuo-2026-01,ningxia-longde-shehuo,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ningxia-longde-shehuo-s1""]"
 ningxia-xiji-chunguan-2026-01,ningxia-xiji-chunguan,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23861""]"
+nmg-chengjisihan-jisi-2026-01,nmg-chengjisihan-jisi,2026,1,unknown,,,,
+qingdao-tianhougong-yuanxiao-2026-01,qingdao-tianhougong-yuanxiao,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""qingdao-tianhougong-yuanxiao-s1""]"
+qinghai-datong-laoyeshan-huaer-2026-01,qinghai-datong-laoyeshan-huaer,2026,1,announced,2026-07-25,2026-07-25,,"[""qinghai-datong-laoyeshan-huaer-s1"",""qinghai-datong-laoyeshan-huaer-s2""]"
 qinghai-guide-liuyue-2026-01,qinghai-guide-liuyue,2026,1,unknown,,,,
+qinghai-huangnan-regong-liuyuehui-2026-01,qinghai-huangnan-regong-liuyuehui,2026,1,derived,2026-07-29,2026-08-07,按农历丙午年六月十六至廿五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""qinghai-huangnan-regong-liuyuehui-s1"",""qinghai-huangnan-regong-liuyuehui-s2""]"
+qinghai-huangyuan-paidenghui-2026-01,qinghai-huangyuan-paidenghui,2026,1,unknown,,,,
+qinghai-huangzhong-taersi-suyouhua-2026-01,qinghai-huangzhong-taersi-suyouhua,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""qinghai-huangzhong-taersi-suyouhua-s1""]"
 qinghai-ledu-huanghedeng-2026-01,qinghai-ledu-huanghedeng,2026,1,derived,2026-03-01,2026-03-04,按农历丙午年正月十三至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15080""]"
+qinghai-minhe-nadunjie-2026-01,qinghai-minhe-nadunjie,2026,1,announced,2026-08-24,2026-10-24,各村轮流举办,"[""ihchina-14972""]"
+qinghai-tongren-regong-liuyuehui-2026-01,qinghai-tongren-regong-liuyuehui,2026,1,unknown,,,,
+qinghai-tongren-yutu-2026-01,qinghai-tongren-yutu,2026,1,unknown,,,,
+qinghai-yushu-saima-2026-01,qinghai-yushu-saima,2026,1,unknown,,,,
+shaanxi-ankang-longzhou-2026-01,shaanxi-ankang-longzhou,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""shaanxi-ankang-longzhou-s1"",""shaanxi-ankang-longzhou-s2""]"
+shaanxi-baishui-jucangjie-2026-01,shaanxi-baishui-jucangjie,2026,1,unknown,,,,
 shaanxi-binxian-dengshan-2026-01,shaanxi-binxian-dengshan,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15088""]"
+shaanxi-hancheng-simaqian-2026-01,shaanxi-hancheng-simaqian,2026,1,unknown,,,,
+shaanxi-huangling-jisi-2026-01,shaanxi-huangling-jisi,2026,1,unknown,,,,
+shaanxi-huayin-laoqiang-2026-01,shaanxi-huayin-laoqiang,2026,1,unknown,,,,
+shaanxi-longxian-shehuo-2026-01,shaanxi-longxian-shehuo,2026,1,unknown,,,,
+shaanxi-mianxian-wuhoumu-2026-01,shaanxi-mianxian-wuhoumu,2026,1,unknown,,,,
+shaanxi-suide-yangge-2026-01,shaanxi-suide-yangge,2026,1,unknown,,,,
+shaanxi-tongchuan-yaowangshan-2026-01,shaanxi-tongchuan-yaowangshan,2026,1,announced,2026-03-19,2026-03-29,,"[""ihchina-15128"",""shaanxi-tongchuan-yaowangshan-s1""]"
+shaanxi-xian-chenghuang-2026-01,shaanxi-xian-chenghuang,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15176""]"
+shaanxi-xian-chengqiang-denghui-2026-01,shaanxi-xian-chengqiang-denghui,2026,1,unknown,,,,
+shaanxi-yanan-ansai-yaogu-2026-01,shaanxi-yanan-ansai-yaogu,2026,1,unknown,,,,
+shandong-jiaozhou-yangge-2026-01,shandong-jiaozhou-yangge,2026,1,unknown,,,,
+shandong-jimo-tianheng-jihai-2026-01,shandong-jimo-tianheng-jihai,2026,1,unknown,,,,
+shandong-jinan-qianfoshan-2026-01,shandong-jinan-qianfoshan,2026,1,announced,2026-04-19,2026-05-05,,"[""shandong-jinan-qianfoshan-s1""]"
 shandong-laiwu-zhongyuan-2026-01,shandong-laiwu-zhongyuan,2026,1,derived,2026-08-27,2026-08-27,按农历丙午年七月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23896""]"
+shandong-linqu-yishan-jiyi-2026-01,shandong-linqu-yishan-jiyi,2026,1,unknown,,,,
+shandong-qingdao-tangqiu-2026-01,shandong-qingdao-tangqiu,2026,1,announced,2026-02-17,2026-03-04,正月初一至十六,"[""shandong-qingdao-tangqiu-s1"",""shandong-qingdao-tangqiu-s2""]"
+shandong-qufu-jikong-2026-01,shandong-qufu-jikong,2026,1,announced,2026-09-28,2026-09-28,,"[""shandong-qufu-jikong-s1""]"
+shandong-rizhao-yuminjie-2026-01,shandong-rizhao-yuminjie,2026,1,announced,2026-07-26,2026-07-26,,"[""shandong-rizhao-yuminjie-s1"",""ihchina-15093""]"
+shandong-rongcheng-guyu-jihai-2026-01,shandong-rongcheng-guyu-jihai,2026,1,unknown,,,,
+shandong-taishan-dongyue-2026-01,shandong-taishan-dongyue,2026,1,unknown,,,,
+shandong-weifang-kite-2026-01,shandong-weifang-kite,2026,1,unknown,,,,
+shandong-yantai-yudeng-2026-01,shandong-yantai-yudeng,2026,1,derived,2026-03-01,2026-03-02,按农历丙午年正月十三至十四换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15110""]"
 shandong-zhangqiu-xinzi-2026-01,shandong-zhangqiu-xinzi,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15197""]"
 shandong-zhoucun-xinzi-2026-01,shandong-zhoucun-xinzi,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15199""]"
 shandong-zibo-huadeng-2026-01,shandong-zibo-huadeng,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15087""]"
+shanghai-fengxian-gundeng-2026-01,shanghai-fengxian-gundeng,2026,1,unknown,,,,
+shanghai-longhua-miaohui-2026-01,shanghai-longhua-miaohui,2026,1,announced,2026-04-30,2026-05-05,,"[""ihchina-15122"",""shanghai-longhua-miaohui-s1"",""shanghai-longhua-miaohui-s2""]"
+shanghai-luodian-longchuan-2026-01,shanghai-luodian-longchuan,2026,1,derived,2026-06-15,2026-06-19,按农历丙午年五月初一至初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14917"",""shanghai-luodian-longchuan-s1""]"
+shanghai-pudong-raolongdeng-2026-01,shanghai-pudong-raolongdeng,2026,1,unknown,,,,
+shanghai-yuyuan-denghui-2026-01,shanghai-yuyuan-denghui,2026,1,unknown,,,,
 shanxi-daixian-ege-naoge-2026-01,shanxi-daixian-ege-naoge,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15188""]"
 shanxi-gaoping-yandi-2026-01,shanxi-gaoping-yandi,2026,1,unknown,,,,
+shanxi-hequ-hehuideng-2026-01,shanxi-hequ-hehuideng,2026,1,derived,2026-08-26,2026-08-28,按农历丙午年七月十四至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15106""]"
+shanxi-hongtong-dahuaishu-2026-01,shanxi-hongtong-dahuaishu,2026,1,unknown,,,,
+shanxi-huairen-wanghuo-2026-01,shanxi-huairen-wanghuo,2026,1,unknown,,,,
+shanxi-jiexiu-hanshi-2026-01,shanxi-jiexiu-hanshi,2026,1,announced,2026-04-04,2026-04-05,,"[""shanxi-jiexiu-hanshi-s1""]"
+shanxi-jinci-miaohui-2026-01,shanxi-jinci-miaohui,2026,1,derived,2026-08-14,2026-08-14,按农历丙午年七月初二换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15120""]"
+shanxi-jinzhong-shehuo-2026-01,shanxi-jinzhong-shehuo,2026,1,derived,2026-02-24,2026-03-08,按农历丙午年正月初八至二十换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""shanxi-jinzhong-shehuo-s1""]"
+shanxi-linfen-weifeng-2026-01,shanxi-linfen-weifeng,2026,1,unknown,,,,
+shanxi-linxian-santou-yangge-2026-01,shanxi-linxian-santou-yangge,2026,1,unknown,,,,
+shanxi-liulin-panzi-2026-01,shanxi-liulin-panzi,2026,1,announced,2026-03-01,2026-03-14,,"[""ihchina-15073"",""shanxi-liulin-panzi-s1""]"
 shanxi-pingding-paomapai-2026-01,shanxi-pingding-paomapai,2026,1,derived,2026-03-04,2026-03-04,按农历丙午年正月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23859""]"
+shanxi-pingyao-zhongguonian-2026-01,shanxi-pingyao-zhongguonian,2026,1,unknown,,,,
+shanxi-puxian-dongyue-2026-01,shanxi-puxian-dongyue,2026,1,derived,2026-05-14,2026-05-14,按农历丙午年三月廿八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15136""]"
+shanxi-qinshui-liushi-2026-01,shanxi-qinshui-liushi,2026,1,unknown,,,,
 shanxi-wanrong-houtu-2026-01,shanxi-wanrong-houtu,2026,1,derived,2026-05-04,2026-05-04,按农历丙午年三月十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""shanxi-wanrong-houtu-s1""]"
+shanxi-wutaishan-luoma-2026-01,shanxi-wutaishan-luoma,2026,1,unknown,,,,
+shanxi-xinjiang-luoguyue-2026-01,shanxi-xinjiang-luoguyue,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""shanxi-xinjiang-luoguyue-s1""]"
 shanxi-yangcheng-huancheng-2026-01,shanxi-yangcheng-huancheng,2026,1,derived,2026-10-18,2026-10-18,按农历丙午年九月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""shanxi-yangcheng-huancheng-s1"",""shanxi-yangcheng-huancheng-s2""]"
 shanxi-yuci-nanzhuang-jiahuo-2026-01,shanxi-yuci-nanzhuang-jiahuo,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15027""]"
+shanxi-yuncheng-guandimiao-2026-01,shanxi-yuncheng-guandimiao,2026,1,unknown,,,,
 shanxi-zezhou-zhongqiu-2026-01,shanxi-zezhou-zhongqiu,2026,1,derived,2026-09-25,2026-09-25,按农历丙午年八月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14934""]"
+shenyang-xibe-xilimama-2026-01,shenyang-xibe-xilimama,2026,1,announced,2026-02-16,2026-03-20,按名录：除夕供奉至二月初二,"[""ihchina-15154""]"
 shenzhen-xiasha-jizu-2026-01,shenzhen-xiasha-jizu,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15222""]"
+sichuan-chengdu-damiao-2026-01,sichuan-chengdu-damiao,2026,1,announced,2026-02-13,2026-03-03,,"[""sichuan-chengdu-damiao-s1"",""sichuan-chengdu-damiao-s2""]"
+sichuan-chengdu-renri-2026-01,sichuan-chengdu-renri,2026,1,derived,2026-02-23,2026-02-23,按农历丙午年正月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""sichuan-chengdu-renri-s1""]"
+sichuan-dujiangyan-fangshui-2026-01,sichuan-dujiangyan-fangshui,2026,1,unknown,,,,
+sichuan-guanghan-baobaojie-2026-01,sichuan-guanghan-baobaojie,2026,1,derived,2026-03-04,2026-03-04,按农历丙午年正月十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""sichuan-guanghan-baobaojie-s1""]"
 sichuan-jiangyou-qinglinkou-2026-01,sichuan-jiangyou-qinglinkou,2026,1,unknown,,,,
+sichuan-kangding-zhuanshan-2026-01,sichuan-kangding-zhuanshan,2026,1,derived,2026-05-24,2026-05-24,按农历丙午年四月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""sichuan-kangding-zhuanshan-s1"",""sichuan-kangding-zhuanshan-s2""]"
+sichuan-langzhong-chunjie-2026-01,sichuan-langzhong-chunjie,2026,1,unknown,,,,
+sichuan-liangshan-huobajie-2026-01,sichuan-liangshan-huobajie,2026,1,announced,2026-08-06,2026-08-08,正日；系列活动 07-19 起,"[""sichuan-liangshan-huobajie-s1"",""sichuan-liangshan-huobajie-s2""]"
+sichuan-liangshan-yizunian-2026-01,sichuan-liangshan-yizunian,2026,1,unknown,,,,
+sichuan-litang-saima-2026-01,sichuan-litang-saima,2026,1,announced,2026-07-30,2026-08-01,,"[""sichuan-litang-saima-s1"",""sichuan-litang-saima-s2""]"
 sichuan-luzhou-yutan-2026-01,sichuan-luzhou-yutan,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-12833""]"
 sichuan-maoxian-qiangnian-2026-01,sichuan-maoxian-qiangnian,2026,1,derived,2026-11-09,2026-11-09,按农历丙午年十月初一换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20107""]"
+sichuan-maoxian-waerwuzu-2026-01,sichuan-maoxian-waerwuzu,2026,1,announced,2026-06-18,2026-06-20,,"[""sichuan-maoxian-waerwuzu-s1"",""sichuan-maoxian-waerwuzu-s2""]"
+sichuan-mianzhu-nianhua-2026-01,sichuan-mianzhu-nianhua,2026,1,announced,2026-02-10,2026-03-03,,"[""sichuan-mianzhu-nianhua-s1""]"
 sichuan-xingwen-daba-2026-01,sichuan-xingwen-daba,2026,1,unknown,,,,
+sichuan-yongren-saizhuangjie-2026-01,sichuan-yongren-saizhuangjie,2026,1,derived,2026-03-03,2026-03-03,按农历丙午年正月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""sichuan-yongren-saizhuangjie-s1"",""sichuan-yongren-saizhuangjie-s2""]"
+sichuan-zigong-denghui-2026-01,sichuan-zigong-denghui,2026,1,unknown,,,,
+taiwan-donggang-yingwang-2026-01,taiwan-donggang-yingwang,2026,1,unknown,,,,
+taiwan-gaoshanzu-fengnian-2026-01,taiwan-gaoshanzu-fengnian,2026,1,announced,2026-07-16,2026-07-19,花莲联合丰年节；各部落 7–8 月自定,"[""taiwan-gaoshanzu-fengnian-s1"",""taiwan-gaoshanzu-fengnian-s2""]"
+taiwan-lanyu-tao-fish-2026-01,taiwan-lanyu-tao-fish,2026,1,unknown,,,,
+taiwan-miaoli-zhailong-2026-01,taiwan-miaoli-zhailong,2026,1,announced,2026-02-25,2026-03-05,,"[""taiwan-miaoli-zhailong-s1"",""taiwan-miaoli-zhailong-s2""]"
+taiwan-penghu-qigui-2026-01,taiwan-penghu-qigui,2026,1,unknown,,,,
+taiwan-taibei-dengjie-2026-01,taiwan-taibei-dengjie,2026,1,announced,2026-02-25,2026-03-15,,"[""taiwan-taibei-dengjie-s1"",""taiwan-taibei-dengjie-s2""]"
 taiwan-taichung-dajia-mazu-raojing-2026-01,taiwan-taichung-dajia-mazu-raojing,2026,1,derived,2026-04-17,2026-04-26,按农历丙午年三月初一至初十换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""taiwan-taichung-dajia-mazu-raojing-s1"",""taiwan-taichung-dajia-mazu-raojing-s2""]"
+taiwan-taidong-yazha-handan-2026-01,taiwan-taidong-yazha-handan,2026,1,unknown,,,,
+taiwan-tainan-yanshui-beehive-2026-01,taiwan-tainan-yanshui-beehive,2026,1,unknown,,,,
+taiwan-tainan-zuoshiliu-2026-01,taiwan-tainan-zuoshiliu,2026,1,derived,2026-08-19,2026-08-19,按农历丙午年七月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""taiwan-tainan-zuoshiliu-s1"",""taiwan-tainan-zuoshiliu-s2""]"
+taiwan-xinbei-pingxi-sky-lantern-2026-01,taiwan-xinbei-pingxi-sky-lantern,2026,1,unknown,,,,
+taiwan-yunlin-beigang-mazu-2026-01,taiwan-yunlin-beigang-mazu,2026,1,unknown,,,,
+tianjin-gegu-baonian-2026-01,tianjin-gegu-baonian,2026,1,derived,2026-02-26,2026-03-04,按农历丙午年正月初十至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""tianjin-gegu-baonian-s1""]"
+tianjin-huanghui-2026-01,tianjin-huanghui,2026,1,unknown,,,,
+tianjin-jinnan-gegu-baonianhui-2026-01,tianjin-jinnan-gegu-baonianhui,2026,1,unknown,,,,
+tianjin-yangliuqing-deng-2026-01,tianjin-yangliuqing-deng,2026,1,unknown,,,,
 xiamen-haicang-wugongge-2026-01,xiamen-haicang-wugongge,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15209""]"
 xiamen-longhai-baoshengdadi-2026-01,xiamen-longhai-baoshengdadi,2026,1,derived,2026-05-01,2026-05-01,按农历丙午年三月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15149""]"
 xinjiang-changji-shehuo-2026-01,xinjiang-changji-shehuo,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-23866""]"
+xinjiang-guerbangjie-2026-01,xinjiang-guerbangjie,2026,1,unknown,,,,
+xinjiang-hasa-akeng-2026-01,xinjiang-hasa-akeng,2026,1,unknown,,,,
+xinjiang-hejing-donggui-2026-01,xinjiang-hejing-donggui,2026,1,unknown,,,,
+xinjiang-nawuzijie-2026-01,xinjiang-nawuzijie,2026,1,unknown,,,,
+xinjiang-rouzijie-2026-01,xinjiang-rouzijie,2026,1,unknown,,,,
+xinjiang-tacheng-saban-2026-01,xinjiang-tacheng-saban,2026,1,unknown,,,,
+xinjiang-tacheng-woqibei-2026-01,xinjiang-tacheng-woqibei,2026,1,unknown,,,,
+xinjiang-tulufan-putao-2026-01,xinjiang-tulufan-putao,2026,1,announced,2026-08-24,,开幕日；结束日未公布,"[""xinjiang-tulufan-putao-s1""]"
+xinjiang-xibo-xiqian-2026-01,xinjiang-xibo-xiqian,2026,1,derived,2026-06-03,2026-06-03,按农历丙午年四月十八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""xinjiang-xibo-xiqian-s1""]"
+xizang-gongbu-xinnian-2026-01,xizang-gongbu-xinnian,2026,1,unknown,,,,
+xizang-jiangzi-dama-2026-01,xizang-jiangzi-dama,2026,1,unknown,,,,
+xizang-lasa-chuanzhao-2026-01,xizang-lasa-chuanzhao,2026,1,unknown,,,,
+xizang-lasa-xuedunjie-2026-01,xizang-lasa-xuedunjie,2026,1,unknown,,,,
 xizang-luosa-canglinian-2026-01,xizang-luosa-canglinian,2026,1,unknown,,,,
+xizang-naqu-saimajie-2026-01,xizang-naqu-saimajie,2026,1,announced,2026-08-10,2026-08-16,,"[""xizang-naqu-saimajie-s1""]"
+xizang-wangguojie-2026-01,xizang-wangguojie,2026,1,unknown,,,,
+yunnan-cangyuan-monihei-2026-01,yunnan-cangyuan-monihei,2026,1,unknown,,,,
+yunnan-chuxiong-chahuajie-2026-01,yunnan-chuxiong-chahuajie,2026,1,derived,2026-03-26,2026-03-26,按农历丙午年二月初八换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""yunnan-chuxiong-chahuajie-s1""]"
+yunnan-chuxiong-huobajie-2026-01,yunnan-chuxiong-huobajie,2026,1,unknown,,,,
+yunnan-dali-baizu-raosanling-2026-01,yunnan-dali-baizu-raosanling,2026,1,derived,2026-06-08,2026-06-10,按农历丙午年四月廿三至廿五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14999"",""ihchina-11083""]"
+yunnan-dali-sanyuejie-2026-01,yunnan-dali-sanyuejie,2026,1,unknown,,,,
+yunnan-dehong-achang-2026-01,yunnan-dehong-achang,2026,1,derived,2026-05-01,2026-05-01,按农历丙午年三月十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""yunnan-dehong-achang-s1""]"
+yunnan-dehong-deang-jiaohua-2026-01,yunnan-dehong-deang-jiaohua,2026,1,announced,2026-04-12,2026-04-14,按名录：清明后第七天起三天,"[""ihchina-15100""]"
+yunnan-dehong-mangshi-poshui-2026-01,yunnan-dehong-mangshi-poshui,2026,1,unknown,,,,
+yunnan-dulong-kazhaowa-2026-01,yunnan-dulong-kazhaowa,2026,1,unknown,,,,
+yunnan-funing-longduan-2026-01,yunnan-funing-longduan,2026,1,unknown,,,,
+yunnan-gongshan-nuzu-xiannujie-2026-01,yunnan-gongshan-nuzu-xiannujie,2026,1,announced,2026-05-01,2026-05-03,按名录：农历三月十五起三天,"[""ihchina-14966""]"
+yunnan-jianchuan-shibaoshan-2026-01,yunnan-jianchuan-shibaoshan,2026,1,derived,2026-09-08,2026-09-10,按农历丙午年七月廿七至廿九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15245""]"
+yunnan-jinuo-temaojie-2026-01,yunnan-jinuo-temaojie,2026,1,announced,2026-02-06,2026-02-08,,"[""ihchina-23613"",""yunnan-jinuo-temaojie-s1""]"
+yunnan-kunming-shilin-huobajie-2026-01,yunnan-kunming-shilin-huobajie,2026,1,unknown,,,,
+yunnan-lahu-hulu-2026-01,yunnan-lahu-hulu,2026,1,announced,2026-04-08,2026-04-10,每年公历 4 月 8–10 日,"[""yunnan-lahu-hulu-s1""]"
+yunnan-lijiang-sanduo-2026-01,yunnan-lijiang-sanduo,2026,1,unknown,,,,
 yunnan-longchuan-munaozongge-2026-01,yunnan-longchuan-munaozongge,2026,1,unknown,,,,
+yunnan-lushui-daoganjie-2026-01,yunnan-lushui-daoganjie,2026,1,unknown,,,,
+yunnan-lvchun-changjieyan-2026-01,yunnan-lvchun-changjieyan,2026,1,announced,2026-11-17,2026-11-17,主宴,"[""yunnan-lvchun-changjieyan-s1"",""yunnan-lvchun-changjieyan-s2""]"
+yunnan-menglian-shenyu-2026-01,yunnan-menglian-shenyu,2026,1,unknown,,,,
+yunnan-mile-axitiaoyue-2026-01,yunnan-mile-axitiaoyue,2026,1,derived,2026-08-06,2026-08-08,按农历丙午年六月廿四至廿六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""yunnan-mile-axitiaoyue-s1"",""yunnan-mile-axitiaoyue-s2""]"
+yunnan-mojiang-twins-2026-01,yunnan-mojiang-twins,2026,1,announced,2026-05-01,2026-05-05,第二十届,"[""yunnan-mojiang-twins-s1""]"
+yunnan-nujiang-kuoshijie-2026-01,yunnan-nujiang-kuoshijie,2026,1,announced,2026-12-19,,持续至 2027 年 1 月上旬,"[""yunnan-nujiang-kuoshijie-s1"",""ihchina-23616""]"
+yunnan-pingbian-huashanjie-2026-01,yunnan-pingbian-huashanjie,2026,1,derived,2026-02-18,2026-02-23,按农历丙午年正月初二至初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15316""]"
+yunnan-shangri-la-duanwu-saima-2026-01,yunnan-shangri-la-duanwu-saima,2026,1,announced,2026-06-19,2026-06-22,,"[""yunnan-shangri-la-duanwu-saima-s1""]"
+yunnan-shilin-mizhi-2026-01,yunnan-shilin-mizhi,2026,1,unknown,,,,
+yunnan-shuangbai-tiger-2026-01,yunnan-shuangbai-tiger,2026,1,derived,2026-02-24,2026-03-03,按农历丙午年正月初八至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-13058""]"
 yunnan-tonghai-gaotai-2026-01,yunnan-tonghai-gaotai,2026,1,derived,2026-03-03,2026-03-04,按农历丙午年正月十五至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15212""]"
+yunnan-wa-mugu-2026-01,yunnan-wa-mugu,2026,1,unknown,,,,
+yunnan-xichou-nvzi-taiyangshan-2026-01,yunnan-xichou-nvzi-taiyangshan,2026,1,derived,2026-03-19,2026-03-19,按农历丙午年二月初一换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""yunnan-xichou-nvzi-taiyangshan-s1""]"
+yunnan-xinping-huajie-2026-01,yunnan-xinping-huajie,2026,1,announced,2026-02-28,2026-03-01,,"[""yunnan-xinping-huajie-s1""]"
+yunnan-xishuangbanna-poshuijie-2026-01,yunnan-xishuangbanna-poshuijie,2026,1,unknown,,,,
+zhejiang-daishan-xieyang-2026-01,zhejiang-daishan-xieyang,2026,1,unknown,,,,
 zhejiang-dongtou-mazu-2026-01,zhejiang-dongtou-mazu,2026,1,derived,2026-05-09,2026-05-09,按农历丙午年三月廿三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20009""]"
+zhejiang-haining-guanchao-2026-01,zhejiang-haining-guanchao,2026,1,announced,2026-09-25,2026-10-07,正日 09-28,"[""zhejiang-haining-guanchao-s1"",""zhejiang-haining-guanchao-s2""]"
+zhejiang-hangzhou-banshan-lixia-2026-01,zhejiang-hangzhou-banshan-lixia,2026,1,unknown,,,,
 zhejiang-hangzhou-heshang-longdeng-2026-01,zhejiang-hangzhou-heshang-longdeng,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15085""]"
+zhejiang-hangzhou-wushan-2026-01,zhejiang-hangzhou-wushan,2026,1,unknown,,,,
+zhejiang-hangzhou-xihu-xiangshi-2026-01,zhejiang-hangzhou-xihu-xiangshi,2026,1,derived,2026-04-06,2026-04-06,按农历丙午年二月十九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""zhejiang-hangzhou-xihu-xiangshi-s1""]"
+zhejiang-hangzhou-xixi-huazhao-2026-01,zhejiang-hangzhou-xixi-huazhao,2026,1,unknown,,,,
+zhejiang-huzhou-hanshan-canhua-2026-01,zhejiang-huzhou-hanshan-canhua,2026,1,unknown,,,,
+zhejiang-jiaojiang-songdashuchuan-2026-01,zhejiang-jiaojiang-songdashuchuan,2026,1,unknown,,,,
 zhejiang-jiaxing-duanwu-2026-01,zhejiang-jiaxing-duanwu,2026,1,derived,2026-06-19,2026-06-19,按农历丙午年五月初五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-20204""]"
+zhejiang-jingning-she-sanyuesan-2026-01,zhejiang-jingning-she-sanyuesan,2026,1,derived,2026-04-19,2026-04-19,按农历丙午年三月初三换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""zhejiang-jingning-she-sanyuesan-s1""]"
+zhejiang-jinyun-xuanyuan-2026-01,zhejiang-jinyun-xuanyuan,2026,1,derived,2026-10-18,2026-10-18,按农历丙午年九月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14977""]"
+zhejiang-jinyun-zhangshanzhai-2026-01,zhejiang-jinyun-zhangshanzhai,2026,1,derived,2026-08-19,2026-08-19,按农历丙午年七月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15131""]"
+zhejiang-lanxi-zhuge-jizu-2026-01,zhejiang-lanxi-zhuge-jizu,2026,1,announced,2026-10-08,2026-10-08,秋祭，农历八月二十八（名录）；另有春祭,"[""ihchina-15224""]"
+zhejiang-longjing-kaicha-2026-01,zhejiang-longjing-kaicha,2026,1,unknown,,,,
+zhejiang-ninghai-qiantong-2026-01,zhejiang-ninghai-qiantong,2026,1,derived,2026-03-02,2026-03-03,按农历丙午年正月十四至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15086""]"
+zhejiang-panan-lianhuo-2026-01,zhejiang-panan-lianhuo,2026,1,derived,2026-10-18,2026-10-18,按农历丙午年九月初九换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""zhejiang-panan-lianhuo-s1""]"
+zhejiang-pujiang-bandedlong-2026-01,zhejiang-pujiang-bandedlong,2026,1,derived,2026-02-17,2026-03-03,按农历丙午年正月初一至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""zhejiang-pujiang-bandedlong-s1"",""ihchina-12829""]"
+zhejiang-pujiang-yinghui-2026-01,zhejiang-pujiang-yinghui,2026,1,derived,2026-03-01,2026-03-03,按农历丙午年正月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15191""]"
+zhejiang-quzhou-jiuhua-2026-01,zhejiang-quzhou-jiuhua,2026,1,unknown,,,,
+zhejiang-quzhou-nankong-2026-01,zhejiang-quzhou-nankong,2026,1,unknown,,,,
+zhejiang-shanmen-jidong-2026-01,zhejiang-shanmen-jidong,2026,1,announced,2026-12-22,2026-12-22,,"[""zhejiang-shanmen-jidong-s1"",""zhejiang-shanmen-jidong-s2""]"
+zhejiang-shaoxing-dayu-2026-01,zhejiang-shaoxing-dayu,2026,1,unknown,,,,
+zhejiang-shaoxing-shunwang-2026-01,zhejiang-shaoxing-shunwang,2026,1,unknown,,,,
+zhejiang-suichang-banchun-2026-01,zhejiang-suichang-banchun,2026,1,unknown,,,,
+zhejiang-taishun-baijiayan-2026-01,zhejiang-taishun-baijiayan,2026,1,derived,2026-03-03,2026-03-04,按农历丙午年正月十五至十六换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""zhejiang-taishun-baijiayan-s1"",""zhejiang-taishun-baijiayan-s2""]"
+zhejiang-wencheng-taigong-2026-01,zhejiang-wencheng-taigong,2026,1,unknown,,,,
+zhejiang-wenling-shitang-2026-01,zhejiang-wenling-shitang,2026,1,derived,2026-08-19,2026-08-19,按农历丙午年七月初七换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-14928""]"
+zhejiang-wenzhou-tanghe-2026-01,zhejiang-wenzhou-tanghe,2026,1,derived,2026-08-25,2026-08-27,按农历丙午年七月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15146""]"
+zhejiang-xiangshan-kaijie-2026-01,zhejiang-xiangshan-kaijie,2026,1,announced,2026-09-15,2026-09-16,,"[""zhejiang-xiangshan-kaijie-s1"",""zhejiang-xiangshan-kaijie-s2""]"
+zhejiang-yongkang-fangyan-2026-01,zhejiang-yongkang-fangyan,2026,1,derived,2026-09-23,2026-09-25,按农历丙午年八月十三至十五换算（香港天文台：2026（丙午 - 肖马）年公历与农历日期对照表）,"[""ihchina-15130""]"
+zhejiang-yueqing-shishoulong-2026-01,zhejiang-yueqing-shishoulong,2026,1,unknown,,,,
+zhejiang-yuhang-gundeng-2026-01,zhejiang-yuhang-gundeng,2026,1,unknown,,,,
+zhejiang-yunhe-mangzhong-kaili-2026-01,zhejiang-yunhe-mangzhong-kaili,2026,1,unknown,,,,

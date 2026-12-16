@@ -9,7 +9,7 @@
 [![数据许可 CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 [![代码许可 Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![版本](https://img.shields.io/badge/version-2026.12-11A3AA.svg)](CHANGELOG.md)
-[![节庆数](https://img.shields.io/badge/festivals-100-orange.svg)](data/festivals.csv)
+[![节庆数](https://img.shields.io/badge/festivals-462-orange.svg)](data/festivals.csv)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-3776AB.svg)](scripts/validate_release.py)
 [![数据校验](https://github.com/deepvoyage-dvgo/folk-year-of-china/actions/workflows/validate-data.yml/badge.svg)](https://github.com/deepvoyage-dvgo/folk-year-of-china/actions/workflows/validate-data.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/deepvoyage-dvgo/folk-year-of-china?style=social)](https://github.com/deepvoyage-dvgo/folk-year-of-china)
@@ -26,7 +26,7 @@
 
 ## 下载数据
 
-当前版本 **2026.12**：收录 100 项节庆、100 条 2026 年日程、107 条公开出处。
+当前版本 **2026.12**：收录 462 项节庆、462 条 2026 年日程、602 条公开出处。
 
 | 文件 | 可以用来做什么 |
 |---|---|
@@ -42,9 +42,9 @@
 
 每项节庆可以有多个年度、多个场次的日程。本版日程覆盖 2026 年，分三种状态：
 
-- **已公布**（2 条）：有主办方公告、政府网站或媒体报道直接支持当年日期。
-- **按规律推算**（81 条）：按经核实的农历举办规律换算，`date_note` 写明换算依据，以当年公告为准。
-- **暂无经核实的日期**（17 条）：本版没有找到可公开核对的当年日期。
+- **已公布**（68 条）：有主办方公告、政府网站或媒体报道直接支持当年日期。
+- **按规律推算**（199 条）：按经核实的农历举办规律换算，`date_note` 写明换算依据，以当年公告为准。
+- **暂无经核实的日期**（195 条）：本版没有找到可公开核对的当年日期。
 
 非遗名录可以佐证项目身份，具体活动日期则需要对应的公告或报道。每一条事实都能在出处表里回查。每项节庆都附有网站详情页链接（`page_url`），可以在网站上查看地图位置和更多介绍。
 
